@@ -22,7 +22,7 @@
 - Built and shipped backend systems and EJS admin panels for **4 production platforms**: Aaina (TravelTech), NiceIQ (MarTech SaaS), Tradava (Home Services Marketplace), and LockedBox (PropTech)
 - Stack: **Node.js, Express.js, TypeScript, JavaScript, MongoDB, EJS** — with occasional frontend work in **React & Next.js**
 - Delivered REST APIs consumed by **Next.js web apps, React apps, and Flutter mobile apps**
-- Integrated **OpenAI, Stripe, Square POS, Postmark, and Ayrshare** APIs across projects
+- Integrated **OpenAI, Stripe, Postmark, and Ayrshare** APIs across projects — and worked alongside a senior developer on Square POS integration
 - Worked alongside senior developer **Nitesh Gurjar** on the NiceIQ platform
 
 ---
@@ -100,15 +100,15 @@
 ---
 
 ### 🔧 Tradava — Two-Sided Tradesperson Marketplace & Community Platform
-**Market:** UK-based
+**Status:** 🚧 In testing — live link coming soon *(UK-based)*
 
 > A unified backend powering web, mobile, and admin clients for a home services marketplace with public job bidding, private invites, and a moderated community.
 
 **Tech Stack:** Node.js, Express, MongoDB, EJS, Next.js API, Mobile API
-**My Role:** Built the **Express backend, REST APIs, and EJS admin panel**. The Next.js web frontend and Flutter mobile apps were built by separate frontend/Flutter developers against my APIs.
+**My Role:** Built the **Express backend, REST APIs, and EJS admin panel**. The Next.js web frontend and Flutter mobile apps were built by other team members against my APIs.
 
 **Key Contributions:**
-- 🌐 Architected a **unified multi-client REST API** serving Next.js web, Flutter mobile apps, and EJS admin panel with role-based access control
+- 🌐 Designed a **unified multi-client REST API** serving Next.js web, Flutter mobile apps, and EJS admin panel with role-based access control
 - 📋 Engineered a **dual-mode job lifecycle**:
   - **Public Jobs:** Multi-bid job postings with category-filtered feeds and in-app negotiation chat
   - **Private Jobs:** Access-controlled exclusive invites restricted to a single targeted tradesperson
@@ -159,7 +159,7 @@
 ---
 
 > ### 📌 A Note on My GitHub Activity
-> *Day-to-day contributions live on **SGV Soft Tech's private GitHub organization**. The public repos below are personal/learning projects from before my production work — the four featured platforms above are company-owned and cannot be shared publicly.*
+> *Day-to-day contributions live on **SGV Soft Tech's private GitHub organization**. The public repos **listed above** are personal/learning projects from before my production work — the four featured platforms above are company-owned and cannot be shared publicly.*
 
 ---
 
@@ -167,7 +167,7 @@
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Yashu658&layout=compact&theme=radical)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Yashu658&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com?user=Yashu658&theme=radical)
 
 ---
 
