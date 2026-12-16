@@ -8,11 +8,22 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently building **AI-powered platforms** and **multi-tenant SaaS applications**
+- 🔭 Currently building **AI-powered platforms** and **multi-tenant SaaS applications** at **SGV Soft Tech**
 - 🌱 Deepening expertise in **TypeScript, AI Integration, and Scalable Backend Architecture**
 - 💡 Passionate about **GenAI applications, marketplace platforms, and complex third-party integrations**
-- 🎯 Goal: **Senior Full-Stack / Backend Engineer**
+- 🎯 Goal: **Full-Stack / Backend Engineer → Senior track**
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/yashu-sharma-16056b341/)
+
+---
+
+## 💼 Experience
+
+**Backend Developer — SGV Soft Tech** *(Last 5 months)*
+- Built and shipped backend systems and EJS admin panels for **4 production platforms**: Aaina (TravelTech), NiceIQ (MarTech SaaS), Tradava (Home Services Marketplace), and LockedBox (PropTech)
+- Stack: **Node.js, Express.js, TypeScript, JavaScript, MongoDB, EJS** — with occasional frontend work in **React & Next.js**
+- Delivered REST APIs consumed by **Next.js web apps, React apps, and Flutter mobile apps**
+- Integrated **OpenAI, Stripe, Square POS, Postmark, and Ayrshare** APIs across projects
+- Worked alongside senior developer **Nitesh Gurjar** on the NiceIQ platform
 
 ---
 
@@ -22,6 +33,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Database & ODM
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -46,17 +58,23 @@
 
 ## 🚀 Featured Production Projects
 
+> *Note: All four projects below were built at SGV Soft Tech. Source code is hosted on the company's private GitHub organization and cannot be shared publicly — architecture walkthroughs available on request.*
+
+---
+
 ### 🧳 Aaina — AI-Powered Social Travel & Itinerary Platform
 **Live:** [aaina.uk](https://aaina.uk/) | [Google Play](https://play.google.com/store/apps/details?id=com.aaina.travel&hl=en_IN) | [App Store](https://apps.apple.com/in/app/aaina-travel/id6782538878)
 
 > A social travel app that transforms user-saved travel reels into optimized, day-by-day AI-generated itineraries.
 
 **Tech Stack:** Node.js, Express, TypeScript, MongoDB, OpenAI API, EJS
+**My Role:** Built the **entire backend REST API and EJS admin panel**. Flutter mobile apps (iOS/Android) were built by a separate Flutter developer against my APIs.
 
 **Key Contributions:**
 - 🏗️ Architected a **type-safe RESTful backend** with strongly typed controllers, services, and middleware
-- 🗄️ Designed **relational NoSQL schemas** linking user profiles, metadata-rich travel reels (location, cost, duration), saved "Wanderlist" collections, and multi-day trip documents
-- 🤖 Engineered a **deterministic OpenAI pipeline** that aggregates reel metadata + trip parameters into structured prompts, generating chronological day-by-day itineraries
+- 🗄️ Designed **referential MongoDB schemas** linking user profiles, metadata-rich travel reels (location, cost, duration), saved "Wanderlist" collections, and multi-day trip documents
+- 🤖 Engineered a **structured-output OpenAI pipeline** that aggregates selected reel metadata + current trip parameters (destination, date range, day count) into a constrained prompt, generating chronological day-by-day itineraries
+- 🧠 **Prompt engineering for realistic scheduling** — the system prompt is tuned to calculate transit/travel time between consecutive stops, use reel data (location, duration, cost) alongside current trip data, and sequence stops logically across days (Stop 1 → Stop 2 → Stop 3 with time slots)
 - 🛠️ Built a **server-side EJS admin dashboard** for content moderation, location verification, and trip oversight
 
 ---
@@ -67,14 +85,16 @@
 > A US-focused multi-tenant B2B SaaS platform enabling multi-business owners to centralize customer data, sync POS transactions, capture leads, and automate marketing.
 
 **Tech Stack:** MERN Stack, EJS, Stripe API, Square POS API, Ayrshare API
+**My Role:** Backend & admin panel developer, working alongside senior developer **Nitesh Gurjar** — owned several feature modules end-to-end.
 
 **Key Contributions:**
-- 🏢 Designed a **hierarchical multi-tenant architecture** allowing one owner to manage multiple isolated "Stores" with independent analytics and subscriptions
-- 💳 Integrated **Stripe per-store subscription billing** with webhook listeners for independent SaaS plan management
-- 📊 Connected **Square POS APIs** for multi-location branch payment sync and real-time customer purchase history
-- 📱 Built a **QR-to-Landing Page lead funnel** with dynamic QR generation and CRM lead tracking
-- 📣 Integrated **Ayrshare API** for automated cross-platform social media posting and ad management
-- 🛠️ Engineered an **EJS super-admin portal** for tenant management, subscription monitoring, and platform auditing
+- 📣 **Social Connect module (end-to-end)** — built the full module where users compose a post, choose target platforms, and publish directly through the integrated **Ayrshare API**
+- 💳 **Stripe POS integration** — integrated Stripe billing for POS/subscription flows *(Square POS connection was handled by senior developer Nitesh Gurjar)*
+- 🖥️ **Landing Page Builder module** — built a builder-style module allowing each user to create, customize, and publish their own live landing page
+- 📱 **QR-to-Landing Page lead funnel** with dynamic QR generation and CRM lead tracking
+- 📊 **CSV import/export** for customer and transaction data
+- 🐛 Resolved **bug fixes** across backend and UI, and worked on **React UI + EJS admin UI** fixes
+- 🛠️ Contributed to the **EJS super-admin portal** for tenant, subscription, and platform management
 
 ---
 
@@ -84,9 +104,10 @@
 > A unified backend powering web, mobile, and admin clients for a home services marketplace with public job bidding, private invites, and a moderated community.
 
 **Tech Stack:** Node.js, Express, MongoDB, EJS, Next.js API, Mobile API
+**My Role:** Built the **Express backend, REST APIs, and EJS admin panel**. The Next.js web frontend and Flutter mobile apps were built by separate frontend/Flutter developers against my APIs.
 
 **Key Contributions:**
-- 🌐 Architected a **unified multi-client REST API** serving Next.js web, native mobile apps, and EJS admin panel with role-based access control
+- 🌐 Architected a **unified multi-client REST API** serving Next.js web, Flutter mobile apps, and EJS admin panel with role-based access control
 - 📋 Engineered a **dual-mode job lifecycle**:
   - **Public Jobs:** Multi-bid job postings with category-filtered feeds and in-app negotiation chat
   - **Private Jobs:** Access-controlled exclusive invites restricted to a single targeted tradesperson
@@ -98,11 +119,12 @@
 ---
 
 ### 📦 LockedBox Inc. — Automated Host Demand & Email Scheduling Engine
-**Live:** [lockedbox.ca](https://lockedbox.ca/)
+**Live:** [lockedbox.ca](https://lockedbox.ca/) *(web-only platform — no mobile app)*
 
 > A Canadian peer-to-peer storage and parking marketplace with automated host demand notifications.
 
 **Tech Stack:** Node.js, Express, MongoDB, Cron Jobs, Postmark API
+**My Role:** Backend feature developer on the existing MERN codebase — owned the automated host demand email module.
 
 **Key Contributions:**
 - ⏰ Built **precision monthly Cron jobs** (`0 0 1,5,12 * *`) triggering host demand workflows on the 1st, 5th, and 12th of each month
@@ -112,22 +134,24 @@
 
 ---
 
-## 📂 Personal & Learning Projects
+## 📂 Early Projects (Learning & Internship)
+
+*These are personal/learning projects from before my production work at SGV Soft Tech.*
 
 - 🛒 [LuckyFoot – E-Commerce Platform](https://github.com/Yashu658/lucky-foot-ecommerce)  
   *Full-stack MERN footwear e-commerce site with authentication, cart, orders, and admin panel.*
 
 - 💬 [ChatApp](https://github.com/Yashu658/ChatApp)  
-  *Real-time chat app built with MERN + Socket.IO for instant communication.*
+  *Real-time chat app built with MERN + Socket.IO.*
 
 - 🥗 [Fruitables React + Tailwind](https://github.com/Yashu658/Fruitables-React-Tailwind)  
-  *Responsive React frontend inspired by Fruitables, styled with Tailwind CSS.*
+  *Responsive React frontend styled with Tailwind CSS.*
 
 - 🧑‍💼 [HR Portal](https://github.com/Yashu658/HR-Portal)  
   *Employee management portal with leave requests, profiles, and admin features.*
 
 - 🌐 [Portfolio](https://github.com/Yashu658/portfolio)  
-  *Personal portfolio site showcasing skills and projects.*
+  *Personal portfolio site.*
 
 ✨ Explore more on my [GitHub Repositories](https://github.com/Yashu658?tab=repositories)
 
