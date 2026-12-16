@@ -158,6 +158,11 @@
 
 ---
 
+> ### 📌 A Note on My GitHub Activity
+> *Day-to-day contributions live on **SGV Soft Tech's private GitHub organization**. The public repos below are personal/learning projects from before my production work — the four featured platforms above are company-owned and cannot be shared publicly.*
+
+---
+
 ## 📊 GitHub Stats
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Yashu658&layout=compact&theme=radical)
